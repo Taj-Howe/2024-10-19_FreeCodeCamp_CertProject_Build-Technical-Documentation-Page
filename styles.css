@@ -1,0 +1,179 @@
+* {
+    padding: 0; /* Removed extra padding */
+    margin: 0;
+    box-sizing: border-box; /* To manage padding and borders within width */
+}
+
+
+:root {
+    --primary-color: #4446FF;
+    --background-color: #121212;
+    --secondary-color: #1B1D36;
+    --accent-color: #7A77FF;
+    --text-color: #EAEAEA;
+    --muted-text-color: #B3B3B3;
+    --error-color: #D7373F;
+    --highlight-color: #3DFF8C;
+  }
+
+
+@media (max-width: 720px) {
+    #navbar {
+        display: none;
+    }
+
+    #main-doc {
+        width: 90vw;
+        max-width: 90vw; /* Override the max-width */
+        padding: 10vw; /* Remove padding to allow full width */
+    }
+}
+
+
+main { 
+    padding: 2vw; 
+    max-width: 60vw;
+    padding-right: 5vw;
+    padding-left: 5vw;
+}
+
+
+html { 
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 10px; 
+    
+}
+
+
+body {
+    display: flex;
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+    width: 100vw; /* Make sure the viewport width covers full screen */
+}
+
+
+
+
+header, h1, h2, h3, h4, p, li { 
+    color: var(--text-color); 
+}
+
+li { 
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    
+}
+
+
+
+header {
+    font-size: 2.3rem;
+    font-weight: bold; 
+    margin: 2vw;
+    padding: .5vw;
+    color: var(--primary-color);
+}
+
+
+h1 {
+    font-size: 3rem; 
+}
+
+h2 { 
+    font-size: 2.2rem; 
+    padding-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.8rem;
+    color: var(--muted-text-color);
+}
+
+p { 
+    font-size: 1.5rem;
+    padding: 2px;
+}
+
+code { 
+    color: var(--highlight-color); 
+}
+ 
+a { 
+    color: var(--accent-color);
+    line-height:5%
+  
+}
+
+#navbar header { 
+
+    padding-top: 5vh; 
+    padding-right: 2vw;
+    padding-left: 2vw;
+    padding-bottom: 2vh;
+}
+
+#navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+#navbar li {
+    list-style: none;
+    width: 100%;
+}
+
+#navbar a {
+    display: block;
+    text-decoration: none;
+    border-bottom: 2px solid var(--highlight-color);
+    color: var(--accent-color);
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 20px 40px; /* Adjust padding for a balanced look */
+    width: 100%; /* Ensures the link fills the list item width */
+}
+
+
+.nav-link.first { 
+
+    border-top:  2px solid var(--highlight-color);
+
+}
+
+.code-block p { 
+    color: var(--text-color)
+}
+
+#navbar { 
+    border-right: 2px solid var(--highlight-color); 
+    margin-top: -2vh;
+    overflow: hidden; 
+    max-width: 350px;
+}
+
+
+#code-block { 
+    border: 3px solid black; 
+    margin: 3vh; 
+
+    background-color: var(--secondary-color);
+}
+
+.code-block-title {
+    max-width: 100%; 
+    border-bottom: 1px solid black;
+    padding: 2vw; 
+    
+}
+
+.code-block-content {    
+    display: flex; 
+    flex-direction: column;
+    padding: 1vw; 
+}
+
+

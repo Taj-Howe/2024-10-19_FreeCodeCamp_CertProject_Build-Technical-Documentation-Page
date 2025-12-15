@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="styles.css" rel="stylesheet"> 
+    <title>Python Technical Documentation</title>
+</head>
+<body>
+
+
+
+   <nav id="navbar"> 
+    <header>Python Technical Documentation</header>
+        <ul>
+            <li> 
+                <a class="nav-link first" href="#Overview">Overview</a></li>
+            <li> 
+                <a class="nav-link" href="#Key_Features">Key Features</a></li>
+            <li> 
+                <a class="nav-link" href="#Installation">Installation</a></li>
+            <li> 
+                <a class="nav-link" href="#Basic_Syntax">Basic Syntax</a></li>
+            <li> 
+                <a class="nav-link" href="#Popular_Libraries">Popular Libraries</a></li>
+            <li> 
+                <a class="nav-link" href="#Virtual_Environments">Virtual Environments</a></li>
+            <li> 
+                <a class="nav-link" href="#Running_a_Script">Running a Script</a></li>
+            <li> 
+                <a class="nav-link" href="#Further_Reading">Further Reading</a></li>
+        </ul>
+
+</nav>
+
+
+
+<main id="main-doc">
+    <section class="main-section" id="Overview">
+        <header>Overview</header>
+            <article>
+                <p>Python is a high-level, interpreted, and general-purpose programming language known for its readability and simplicity. It supports multiple programming paradigms, including procedural, object-oriented, and functional programming. Python is widely used for web development, data analysis, automation, scientific computing, and more...</p>
+            </article>
+    </section>
+    <section class="main-section" id="Key_Features">
+        <header>Key Features</header>
+            <article>
+                <ul>
+                    <li>Interpreted Language: Python executes code line by line, which makes debugging easy and development faster.</li>
+                    <li>Dynamic Typing: Variable types are determined at runtime, allowing for flexibility in code.</li>
+                    <li>Object-Oriented: Python supports classes and objects, enabling code reuse and modularity.</li>
+                    <li>Extensive Standard Library: Python comes with a comprehensive standard library, providing modules for file I/O, system calls, networking, and more.</li>                    
+                    <li>Cross-Platform Compatibility: Python can run on various operating systems like Windows, macOS, and Linux.</li>
+                    <li>Third-Party Packages: Python has a vast ecosystem of third-party libraries accessible via the Python Package Index (PyPI), making it easy to extend the language’s functionality.</li>                    
+                </ul>
+            </article>
+    </section>
+    <section class="main-section" id="Installation">
+        <header>Installation</header>
+            <article>
+                <p>Python can be installed from python.org. Verify the installation by running:</p>
+                <div id="code-block"> 
+                    <div id="code-block-title" class="code-block-title">
+                        <p>bash</p>
+                    </div> 
+                    <div id="code-block-content" class="code-block-content">
+                        <code>python --version</code>    
+                    </div> 
+                  </div>
+            <p>or</p>
+            <div id="code-block"> 
+                <div id="code-block-title" class="code-block-title">
+                    <p>bash</p>
+                </div> 
+                <div id="code-block-content" class="code-block-content">
+                    <code>python3 --version</code>    
+                </div> 
+            </div>
+            </article>
+     </section>
+    <section class="main-section" id="Basic_Syntax">
+        <header>Basic Syntax</header>
+            <article>
+                <h2>Variables</h2>
+                    <p>Python variables are dynamically typed:.</p>
+                    <div id="code-block"> 
+                        <div id="code-block-title" class="code-block-title">
+                            <p>Python</p>
+                        </div> 
+                        <div id="code-block-content" class="code-block-content">
+                            <code>x = 10        # Integer</code>   
+                            <code>y = 3.14      # Float</code> 
+                            <code>name = "Taj"  # String</code>
+                        </div> 
+                     </div>
+                <h2>Data Structures</h2>
+                    <h3>Lists: Ordered, mutable collections.</h3>
+                       <div id="code-block"> 
+                        <div id="code-block-title" class="code-block-title">
+                            <p>Python</p>
+                        </div> 
+                        <div id="code-block-content" class="code-block-content">
+                             <code>my_list = [1, 2, 3]r</code>   
+                        </div> 
+                      </div>
+                    <h3>Tuples: Ordered, immutable collections.</h3>
+                    <div id="code-block"> 
+                        <div id="code-block-title" class="code-block-title">
+                            <p>Python</p>
+                        </div> 
+                        <div id="code-block-content" class="code-block-content">
+                            <code>my_tuple = (1, 2, 3)</code>   
+                        </div> 
+                    </div>
+                     <h3>Dictionaries: Key-value pairs.</h3>
+                    <div id="code-block"> 
+                        <div id="code-block-title" class="code-block-title">
+                            <p>Python</p>
+                        </div> 
+                        <div id="code-block-content" class="code-block-content">
+                            <code>my_dict = {"key": "value"}</code>   
+                        </div> 
+                    </div>    
+                <h2>Functions</h2>
+                  <p>Python functions are defined using the def keyword:</p>
+                    <div id="code-block"> 
+                        <div id="code-block-title" class="code-block-title">
+                            <p>Python</p>
+                        </div> 
+                        <div id="code-block-content" class="code-block-content">
+                            <code>def greet(name):</code>   
+                            <code>    return f"Hello, {name}!"</code>   
+                        </div> 
+                    </div>   
+        <h2>Control Flow</h2> 
+        <p>Python uses indentation to define blocks of code:</p>
+        <div id="code-block"> 
+            <div id="code-block-title" class="code-block-title">
+                <p>Python</p>
+            </div> 
+            <div id="code-block-content" class="code-block-content">
+                <code>if x > 5:</code>
+                <code>    print("x is greater than 5")</code>
+                <code>else:</code>
+                    <code>print("x is less than or equal to 5")</code>    
+            </div> 
+         </div>  
+        </article> 
+     </section>
+       
+    <section class="main-section" id="Popular_Libraries">
+        <header>Popular Libraries</header>
+             <article>
+                <ul>
+                    <li>NumPy: For numerical computations and matrix operations.</li>
+                    <li>Pandas: For data manipulation and analysis.</li>
+                    <li>Matplotlib: For data visualization.</li>
+                    <li>Django/Flask: For web development.</li>
+
+                 </ul>
+             </article>
+     </section>
+    <section class="main-section" id="Virtual_Environments">
+        <header>Virtual Environments</header>
+            <article>
+                <p>To manage dependencies, Python uses virtual environments:</p> 
+                <div id="code-block"> 
+                    <div id="code-block-title" class="code-block-title">
+                        <p>Bash</p>
+                    </div> 
+                    <div id="code-block-content" class="code-block-content">
+                        <code>python -m venv myenv</code>    
+                        <code>source myenv/bin/activate  # macOS/Linux</code>
+                    <code>myenv\Scripts\activate     # Windows</code>                         
+                    </div> 
+                 </div>
+             </article>
+     </section>
+    <section class="main-section" id="Running_a_Script"> 
+        <header>Running a Script</header>
+            <article> 
+                <p>Save your code in a .py file and run:</p>
+                <div id="code-block"> 
+                    <div id="code-block-title" class="code-block-title">
+                        <p>Bash</p>
+                    </div> 
+                    <div id="code-block-content" class="code-block-content">
+                        <code>python script.py</code>    
+                    </div> 
+                </div>
+            </article>
+     </section>
+     
+    <section class="main-section" id="Further_Reading">
+    <header>Further Reading</header>
+        <ul>
+            <li><a href="https://docs.python.org/3/" target="_blank">Python Documentation</a></li>
+            <li><a href="https://pep8.org/" target="_blank">PEP 8 - Python Style Guide</a></li>
+        </ul>
+     </section>
+   </main> 
+  </body>
+ </html>
